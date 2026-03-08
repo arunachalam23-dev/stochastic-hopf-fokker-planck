@@ -1,6 +1,6 @@
 # Fokker–Planck Analysis of a Stochastic Hopf Oscillator
 
-This repository contains my winter internship report at IISER TVM.
+This repository contains my winter internship report at IIT Madras.
 
 Topics covered:
 - Fokker–Planck equation derivation
@@ -10,4 +10,4 @@ Topics covered:
 - Method of characteristics
 - Numerical visualizations
 
-Supervisor: Dr. D. V. Senthilkumar
+Supervisor: Dr. Nidish Narayanaa Balaji
